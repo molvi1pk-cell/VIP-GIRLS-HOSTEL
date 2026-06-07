@@ -1,0 +1,2 @@
+# VIP-GIRLS-HOSTEL
+VIP GIRLS HOSTEL in Gujrat Pakistan
